@@ -1,13 +1,16 @@
+# Hi, I'm Aung Zaw Pyae 👋
 
-- # Hi, I’m Aung Zaw Pyae 👋  
-🔧 Flutter & Laravel Developer  
-📈 Exploring Crypto, AI & Financial Freedom  
-🚀 Currently working on: Software engineering
+Flutter & Laravel developer.
 
-### 🚀 Tech Stack
-Flutter • Laravel • Postgres • REST API • OpenAI API,Supabase, Javascript, VueJs.
+- 🔧 Building web backends, APIs and mobile apps
+- 🤖 Exploring crypto and AI
+- 🎧 Currently building [Nar Htaung](https://github.com/aungzawpyae/narhtaung) — an open-source Android app for saving audio and listening offline
 
-[![Aung Zaw's GitHub stats](https://github-readme-stats.vercel.app/api?username=yourusername&show_icons=true)](https://github.com/yourusername)
+### 🚀 Tech stack
 
-
-
+| | |
+|---|---|
+| **Backend** | Laravel · PostgreSQL · Supabase · REST APIs |
+| **Frontend** | Vue.js · JavaScript |
+| **Mobile** | Flutter |
+| **AI** | OpenAI API |
