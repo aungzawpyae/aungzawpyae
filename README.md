@@ -19,5 +19,5 @@ I came up through web and mobile development, and these days most of my time goe
 | **AI** | Model training · TTS · ASR · Claude Code · OpenAI API |
 | **Languages** | Python · Rust · Kotlin · Swift · PHP · JavaScript · Dart |
 | **Mobile** | Android (Jetpack Compose) · iOS · Flutter |
-| **Web** | Laravel · Vue.js |
+| **Web** | Laravel · React · Vue.js |
 | **Data** | PostgreSQL · Supabase |
